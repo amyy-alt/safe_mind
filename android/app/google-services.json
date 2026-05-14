@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "128291618685",
+    "project_id": "safemind-7a1b6",
+    "storage_bucket": "safemind-7a1b6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:128291618685:android:1a12d9c9edee7c1af01614",
+        "android_client_info": {
+          "package_name": "android.permission.INTERNET"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBq2eC7DAM1-GZW5sEAqOFWlj40TLZZCBU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:128291618685:android:532c6f8862dafb7cf01614",
+        "android_client_info": {
+          "package_name": "com.example.safemind"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBq2eC7DAM1-GZW5sEAqOFWlj40TLZZCBU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
